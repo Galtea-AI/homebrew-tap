@@ -5,7 +5,7 @@
 class Galtea < Formula
   desc "Galtea CLI - terminal-native client for the Galtea AI testing & evaluation platform"
   homepage "https://galtea.ai"
-  version "5.32.0"
+  version "5.33.0"
   license "Apache-2.0"
 
   conflicts_with "galtea@4.24", because: "both install a `galtea` binary"
@@ -46,19 +46,20 @@ class Galtea < Formula
   conflicts_with "galtea@5.30", because: "both install a `galtea` binary"
   conflicts_with "galtea@5.31", because: "both install a `galtea` binary"
   conflicts_with "galtea@5.32", because: "both install a `galtea` binary"
+  conflicts_with "galtea@5.33", because: "both install a `galtea` binary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.32.0/galtea_5.32.0_darwin_amd64.tar.gz"
-      sha256 "a443e34f30359c49d5f1707296207e0931f3f53779d36fe9c6ff9a70590cc99a"
+      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.33.0/galtea_5.33.0_darwin_amd64.tar.gz"
+      sha256 "6a34cd4ae203eddfcba23f4857e12aa0038dfd402d1b9b80093aa663e45933e1"
 
       def install
         bin.install "galtea"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.32.0/galtea_5.32.0_darwin_arm64.tar.gz"
-      sha256 "76a33240cac9cd4e618d11627c0e76dc1de7d4c5259ec1eff5e97f3a85bc3de1"
+      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.33.0/galtea_5.33.0_darwin_arm64.tar.gz"
+      sha256 "b8b9b98db84056b071369c95c294f35726a56507608e0e3346829b17bbd2bd9b"
 
       def install
         bin.install "galtea"
@@ -68,16 +69,16 @@ class Galtea < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.32.0/galtea_5.32.0_linux_amd64.tar.gz"
-      sha256 "b68c7d1fdc572ca4fbb88be28a98401993154ac0b4e66da3e12c2609cbbfc309"
+      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.33.0/galtea_5.33.0_linux_amd64.tar.gz"
+      sha256 "ef57f4b0dbd127b6b465ff6d6932c6245a1805a0c3edc1e53b8878fbae43a1d2"
 
       def install
         bin.install "galtea"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.32.0/galtea_5.32.0_linux_arm64.tar.gz"
-      sha256 "84dc36719364f4cfc935e2a946d698e7067c9535fb832fbb2a055520a72562d0"
+      url "https://github.com/Galtea-AI/homebrew-tap/releases/download/5.33.0/galtea_5.33.0_linux_arm64.tar.gz"
+      sha256 "5bb62584b0f9d511d45b4d96c1a95e92bda8381844ba479c7b1c7da990387d44"
 
       def install
         bin.install "galtea"
