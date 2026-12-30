@@ -47,6 +47,7 @@ class GalteaAT531 < Formula
   conflicts_with "galtea@5.30", because: "both install a `galtea` binary"
   conflicts_with "galtea@5.32", because: "both install a `galtea` binary"
   conflicts_with "galtea@5.33", because: "both install a `galtea` binary"
+  conflicts_with "galtea@5.34", because: "both install a `galtea` binary"
 
   on_macos do
     if Hardware::CPU.intel?
